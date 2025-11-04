@@ -1,0 +1,43 @@
+\
+# --- Rust ---
+/target/
+**/target/
+Cargo.lock
+# If you are publishing libraries, consider removing previous line to keep Cargo.lock in VCS
+
+# --- Python / maturin ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+*.dylib
+*.egg-info/
+dist/
+build/
+target/wheels/
+.maturin/
+.venv/
+.venv*/
+.env
+.env.*
+.python-version
+.ruff_cache/
+.pytest_cache/
+
+# --- IDE / OS ---
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# --- Logs / temp ---
+*.log
+*.tmp
+*.swp
+*.swo
+
+# --- Notebooks (optional) ---
+# *.ipynb_checkpoints/
+
